@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T15:21:32.150Z",
+  "lastUpdated": "2026-12-07T18:42:11.149Z",
   "topTracks": [
     {
       "name": "AHH YEA",
@@ -128,13 +128,6 @@
       "external_url": "https://open.spotify.com/track/3k73xs8bdbkI8yM4ez4Rdl"
     },
     {
-      "name": "ALL SPEAKERS GO TO HEAVEN",
-      "artist": "Lucy Bedroque",
-      "album": "c",
-      "image": "https://i.scdn.co/image/ab67616d0000b27342f1c3ef70c241fe934bbcca",
-      "external_url": "https://open.spotify.com/track/3zKdA7oG1Fh7Qo18n55LV3"
-    },
-    {
       "name": "Don't get stuck",
       "artist": "kuru",
       "album": "Backstage hologram",
@@ -175,6 +168,13 @@
       "album": "Backstage hologram",
       "image": "https://i.scdn.co/image/ab67616d0000b273858d1a7c08f66e43a7c12e63",
       "external_url": "https://open.spotify.com/track/1eROUyolOlu29FFHoBPLmU"
+    },
+    {
+      "name": "TF? (from GTAVI: The Album)",
+      "artist": "Don Toliver",
+      "album": "TF? (from GTAVI: The Album)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273bbc6e8e1ed42734d00e37ac0",
+      "external_url": "https://open.spotify.com/track/5W73OtEOh5QPw3GpUwZ4mI"
     }
   ],
   "topArtists": [
@@ -234,6 +234,14 @@
       "external_url": "https://open.spotify.com/artist/3J3ngZn7GjzjwCPBkqtz65"
     },
     {
+      "name": "Drake",
+      "genres": [
+        "rap"
+      ],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
+      "external_url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+    },
+    {
       "name": "Destroy Lonely",
       "genres": [
         "rage rap"
@@ -242,21 +250,13 @@
       "external_url": "https://open.spotify.com/artist/1HPW4jeRjXBFRoUnSvBzoD"
     },
     {
-      "name": "KULAPHANTASY",
+      "name": "Ecco2k",
       "genres": [
-        "experimental hip hop",
+        "cloud rap",
         "hyperpop"
       ],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebea6694bc4f8d3bc746bc8eb2",
-      "external_url": "https://open.spotify.com/artist/0h0owg66fumDOks3UBAkGz"
-    },
-    {
-      "name": "Drake",
-      "genres": [
-        "rap"
-      ],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
-      "external_url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      "image": "https://i.scdn.co/image/ab6761610000e5eb3745cfc78664b05f0ca32584",
+      "external_url": "https://open.spotify.com/artist/6hG0VsXXlD10l60TqiIHIX"
     }
   ]
 }
