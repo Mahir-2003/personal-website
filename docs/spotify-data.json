@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-07T18:42:11.149Z",
+  "lastUpdated": "2026-12-08T17:48:04.928Z",
   "topTracks": [
     {
       "name": "AHH YEA",
       "artist": "Playboi Carti",
       "album": "Grand Theft Auto VI: The Album",
-      "image": "https://i.scdn.co/image/ab67616d0000b273a4bc09332c8bf159dc4937cb",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
       "external_url": "https://open.spotify.com/track/5tLZfwzwK8KxoBsNwbNFDI"
     },
     {
@@ -197,6 +197,14 @@
       "external_url": "https://open.spotify.com/artist/1KJ5ZZBncdHtz60i3fiQYu"
     },
     {
+      "name": "Playboi Carti",
+      "genres": [
+        "rage rap"
+      ],
+      "image": "https://i.scdn.co/image/ab6761610000e5ebba50ca67ffc3097f6ea1710a",
+      "external_url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
+    },
+    {
       "name": "Say Now",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb44c56eaaf4f80263ec02248a",
@@ -217,14 +225,6 @@
       "external_url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
     },
     {
-      "name": "Playboi Carti",
-      "genres": [
-        "rage rap"
-      ],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebba50ca67ffc3097f6ea1710a",
-      "external_url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
-    },
-    {
       "name": "prettifun",
       "genres": [
         "rage rap",
@@ -242,14 +242,6 @@
       "external_url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
     },
     {
-      "name": "Destroy Lonely",
-      "genres": [
-        "rage rap"
-      ],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebd4687f69ce1804bdbbc05517",
-      "external_url": "https://open.spotify.com/artist/1HPW4jeRjXBFRoUnSvBzoD"
-    },
-    {
       "name": "Ecco2k",
       "genres": [
         "cloud rap",
@@ -257,6 +249,14 @@
       ],
       "image": "https://i.scdn.co/image/ab6761610000e5eb3745cfc78664b05f0ca32584",
       "external_url": "https://open.spotify.com/artist/6hG0VsXXlD10l60TqiIHIX"
+    },
+    {
+      "name": "Destroy Lonely",
+      "genres": [
+        "rage rap"
+      ],
+      "image": "https://i.scdn.co/image/ab6761610000e5ebd4687f69ce1804bdbbc05517",
+      "external_url": "https://open.spotify.com/artist/1HPW4jeRjXBFRoUnSvBzoD"
     }
   ]
 }
