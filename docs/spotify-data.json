@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T17:48:04.928Z",
+  "lastUpdated": "2026-12-09T20:08:02.020Z",
   "topTracks": [
     {
       "name": "AHH YEA",
@@ -44,6 +44,20 @@
       "external_url": "https://open.spotify.com/track/2QrLrUqdSg5njDVEqq5QFp"
     },
     {
+      "name": "Met my match",
+      "artist": "Say Now",
+      "album": "Met my match",
+      "image": "https://i.scdn.co/image/ab67616d0000b27377974b92208cc63b1cdde2ae",
+      "external_url": "https://open.spotify.com/track/6DgMjSTiKodctEfV68Azlf"
+    },
+    {
+      "name": "Blowing Emotions",
+      "artist": "Nine Vicious",
+      "album": "EMOTIONS",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739382b279fa552e0fae460a85",
+      "external_url": "https://open.spotify.com/track/3tJwazgzs1oyFeBZboDczp"
+    },
+    {
       "name": "No pyjamas",
       "artist": "Say Now",
       "album": "Say what you see",
@@ -58,13 +72,6 @@
       "external_url": "https://open.spotify.com/track/62hqNk13CuFLOpCw1cPMAF"
     },
     {
-      "name": "Met my match",
-      "artist": "Say Now",
-      "album": "Met my match",
-      "image": "https://i.scdn.co/image/ab67616d0000b27377974b92208cc63b1cdde2ae",
-      "external_url": "https://open.spotify.com/track/6DgMjSTiKodctEfV68Azlf"
-    },
-    {
       "name": "FACT 2",
       "artist": "POiSON GiRL FRiEND",
       "album": "MELTING MOMENT",
@@ -72,18 +79,18 @@
       "external_url": "https://open.spotify.com/track/6TsPjwYTD7nDTvpIQdi6qc"
     },
     {
-      "name": "PEACE IN PANDEMONIUM",
-      "artist": "Lucy Bedroque",
-      "album": "c",
-      "image": "https://i.scdn.co/image/ab67616d0000b27342f1c3ef70c241fe934bbcca",
-      "external_url": "https://open.spotify.com/track/1QIJivmbJu0ti0rTk1CujQ"
-    },
-    {
       "name": "Tofu",
       "artist": "kuru",
       "album": "Backstage hologram",
       "image": "https://i.scdn.co/image/ab67616d0000b273858d1a7c08f66e43a7c12e63",
       "external_url": "https://open.spotify.com/track/506gkKhPTLXEbmpBqJaA3h"
+    },
+    {
+      "name": "PEACE IN PANDEMONIUM",
+      "artist": "Lucy Bedroque",
+      "album": "c",
+      "image": "https://i.scdn.co/image/ab67616d0000b27342f1c3ef70c241fe934bbcca",
+      "external_url": "https://open.spotify.com/track/1QIJivmbJu0ti0rTk1CujQ"
     },
     {
       "name": "Aaj Shanibar",
@@ -168,13 +175,6 @@
       "album": "Backstage hologram",
       "image": "https://i.scdn.co/image/ab67616d0000b273858d1a7c08f66e43a7c12e63",
       "external_url": "https://open.spotify.com/track/1eROUyolOlu29FFHoBPLmU"
-    },
-    {
-      "name": "TF? (from GTAVI: The Album)",
-      "artist": "Don Toliver",
-      "album": "TF? (from GTAVI: The Album)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273bbc6e8e1ed42734d00e37ac0",
-      "external_url": "https://open.spotify.com/track/5W73OtEOh5QPw3GpUwZ4mI"
     }
   ],
   "topArtists": [
@@ -211,10 +211,12 @@
       "external_url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
     },
     {
-      "name": "Don Toliver",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb95ef459a84c75fbdc20a070c",
-      "external_url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+      "name": "Drake",
+      "genres": [
+        "rap"
+      ],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
+      "external_url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
     },
     {
       "name": "Travis Scott",
@@ -223,6 +225,12 @@
       ],
       "image": "https://i.scdn.co/image/ab6761610000e5eb19c2790744c792d05570bb71",
       "external_url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+    },
+    {
+      "name": "Don Toliver",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb95ef459a84c75fbdc20a070c",
+      "external_url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
     },
     {
       "name": "prettifun",
@@ -234,12 +242,12 @@
       "external_url": "https://open.spotify.com/artist/3J3ngZn7GjzjwCPBkqtz65"
     },
     {
-      "name": "Drake",
+      "name": "Destroy Lonely",
       "genres": [
-        "rap"
+        "rage rap"
       ],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
-      "external_url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      "image": "https://i.scdn.co/image/ab6761610000e5ebd4687f69ce1804bdbbc05517",
+      "external_url": "https://open.spotify.com/artist/1HPW4jeRjXBFRoUnSvBzoD"
     },
     {
       "name": "Ecco2k",
@@ -249,14 +257,6 @@
       ],
       "image": "https://i.scdn.co/image/ab6761610000e5eb3745cfc78664b05f0ca32584",
       "external_url": "https://open.spotify.com/artist/6hG0VsXXlD10l60TqiIHIX"
-    },
-    {
-      "name": "Destroy Lonely",
-      "genres": [
-        "rage rap"
-      ],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebd4687f69ce1804bdbbc05517",
-      "external_url": "https://open.spotify.com/artist/1HPW4jeRjXBFRoUnSvBzoD"
     }
   ]
 }
