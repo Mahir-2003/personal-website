@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:08:02.020Z",
+  "lastUpdated": "2026-12-10T22:05:27.815Z",
   "topTracks": [
     {
       "name": "AHH YEA",
@@ -23,13 +23,6 @@
       "external_url": "https://open.spotify.com/track/0eudKExxZrQIO4Ay6TagpL"
     },
     {
-      "name": "healing spiritual echo",
-      "artist": "meat computer",
-      "album": "slept on the floor still dreamt about you (pop edition)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734cac4a4cc899ccf1b9eed0bb",
-      "external_url": "https://open.spotify.com/track/394rVJKNJM0HfFEgRWY7i0"
-    },
-    {
       "name": "Pillow",
       "artist": "Say Now",
       "album": "Say what you see",
@@ -49,6 +42,13 @@
       "album": "Met my match",
       "image": "https://i.scdn.co/image/ab67616d0000b27377974b92208cc63b1cdde2ae",
       "external_url": "https://open.spotify.com/track/6DgMjSTiKodctEfV68Azlf"
+    },
+    {
+      "name": "healing spiritual echo",
+      "artist": "meat computer",
+      "album": "slept on the floor still dreamt about you (pop edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734cac4a4cc899ccf1b9eed0bb",
+      "external_url": "https://open.spotify.com/track/394rVJKNJM0HfFEgRWY7i0"
     },
     {
       "name": "Blowing Emotions",
@@ -79,6 +79,27 @@
       "external_url": "https://open.spotify.com/track/6TsPjwYTD7nDTvpIQdi6qc"
     },
     {
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "artist": "Don Toliver",
+      "album": "NITROUS",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "external_url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF"
+    },
+    {
+      "name": "Too Fast 4 You!",
+      "artist": "OsamaSon",
+      "album": "Too Fast 4 You!",
+      "image": "https://i.scdn.co/image/ab67616d0000b273586ca23561aae2b985e60499",
+      "external_url": "https://open.spotify.com/track/42RI8FkS5TUUh2WgCnlZ4C"
+    },
+    {
+      "name": "Crème Brûlée (feat. YoungBoy Never Broke Again)",
+      "artist": "Don Toliver",
+      "album": "NITROUS",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "external_url": "https://open.spotify.com/track/3KlXQiQMbAnGz3cXADWMed"
+    },
+    {
       "name": "Tofu",
       "artist": "kuru",
       "album": "Backstage hologram",
@@ -100,6 +121,13 @@
       "external_url": "https://open.spotify.com/track/31KWQUc0jo0qjZeqduEovA"
     },
     {
+      "name": "Party With The Boys",
+      "artist": "Don Toliver",
+      "album": "NITROUS",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "external_url": "https://open.spotify.com/track/6tNBKI8Bw6VQcraQ5x1Hcb"
+    },
+    {
       "name": "FW19",
       "artist": "kuru",
       "album": "Backstage hologram",
@@ -119,13 +147,6 @@
       "album": "Burn This Shit Down (from GTAVI: The Album)",
       "image": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
       "external_url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb"
-    },
-    {
-      "name": "Crème Brûlée (feat. YoungBoy Never Broke Again)",
-      "artist": "Don Toliver",
-      "album": "NITROUS",
-      "image": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
-      "external_url": "https://open.spotify.com/track/3KlXQiQMbAnGz3cXADWMed"
     },
     {
       "name": "You Blossom Like Sakura",
@@ -154,30 +175,15 @@
       "album": "Revengeseekerz",
       "image": "https://i.scdn.co/image/ab67616d0000b273ab0d83b752dcf9f2a7ddd51b",
       "external_url": "https://open.spotify.com/track/7a4dV5aM4pHsTdOkqIVK8l"
-    },
-    {
-      "name": "MISS BEHAVIOR",
-      "artist": "Lucy Bedroque",
-      "album": "c",
-      "image": "https://i.scdn.co/image/ab67616d0000b27342f1c3ef70c241fe934bbcca",
-      "external_url": "https://open.spotify.com/track/5DaK0bzgMYLGUEGKKe8kMH"
-    },
-    {
-      "name": "Cloud 9",
-      "artist": "Tinashe",
-      "album": "Popstar",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf",
-      "external_url": "https://open.spotify.com/track/5ukcdW4MPdIVbda5IXed1d"
-    },
-    {
-      "name": "Shibuya transfer",
-      "artist": "kuru",
-      "album": "Backstage hologram",
-      "image": "https://i.scdn.co/image/ab67616d0000b273858d1a7c08f66e43a7c12e63",
-      "external_url": "https://open.spotify.com/track/1eROUyolOlu29FFHoBPLmU"
     }
   ],
   "topArtists": [
+    {
+      "name": "Don Toliver",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb95ef459a84c75fbdc20a070c",
+      "external_url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+    },
     {
       "name": "Lucy Bedroque",
       "genres": [
@@ -211,26 +217,12 @@
       "external_url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
     },
     {
-      "name": "Drake",
-      "genres": [
-        "rap"
-      ],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
-      "external_url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
-    },
-    {
       "name": "Travis Scott",
       "genres": [
         "rap"
       ],
       "image": "https://i.scdn.co/image/ab6761610000e5eb19c2790744c792d05570bb71",
       "external_url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
-    },
-    {
-      "name": "Don Toliver",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb95ef459a84c75fbdc20a070c",
-      "external_url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
     },
     {
       "name": "prettifun",
@@ -240,6 +232,14 @@
       ],
       "image": "https://i.scdn.co/image/ab6761610000e5ebac465ae2e1060d01c4b00e92",
       "external_url": "https://open.spotify.com/artist/3J3ngZn7GjzjwCPBkqtz65"
+    },
+    {
+      "name": "Drake",
+      "genres": [
+        "rap"
+      ],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
+      "external_url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
     },
     {
       "name": "Destroy Lonely",
