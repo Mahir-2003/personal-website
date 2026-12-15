@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T21:00:10.881Z",
+  "lastUpdated": "2026-12-15T00:50:06.997Z",
   "topTracks": [
     {
       "name": "AHH YEA",
@@ -44,13 +44,6 @@
       "external_url": "https://open.spotify.com/track/3tJwazgzs1oyFeBZboDczp"
     },
     {
-      "name": "FACT 2",
-      "artist": "POiSON GiRL FRiEND",
-      "album": "MELTING MOMENT",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f78bb04e337eb2cb5e249cb4",
-      "external_url": "https://open.spotify.com/track/6TsPjwYTD7nDTvpIQdi6qc"
-    },
-    {
       "name": "No pyjamas",
       "artist": "Say Now",
       "album": "Say what you see",
@@ -72,18 +65,18 @@
       "external_url": "https://open.spotify.com/track/62hqNk13CuFLOpCw1cPMAF"
     },
     {
+      "name": "FACT 2",
+      "artist": "POiSON GiRL FRiEND",
+      "album": "MELTING MOMENT",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f78bb04e337eb2cb5e249cb4",
+      "external_url": "https://open.spotify.com/track/6TsPjwYTD7nDTvpIQdi6qc"
+    },
+    {
       "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
       "artist": "Don Toliver",
       "album": "NITROUS",
       "image": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
       "external_url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo"
-    },
-    {
-      "name": "You Blossom Like Sakura",
-      "artist": "thewholeworld",
-      "album": "Elevated Motion",
-      "image": "https://i.scdn.co/image/ab67616d0000b273e952483597db48484fce4e6b",
-      "external_url": "https://open.spotify.com/track/3k73xs8bdbkI8yM4ez4Rdl"
     },
     {
       "name": "Too Fast 4 You!",
@@ -98,13 +91,6 @@
       "album": "NITROUS",
       "image": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
       "external_url": "https://open.spotify.com/track/25xNxa7LkYxny76ilv1ap6"
-    },
-    {
-      "name": "PEACE IN PANDEMONIUM",
-      "artist": "Lucy Bedroque",
-      "album": "c",
-      "image": "https://i.scdn.co/image/ab67616d0000b27342f1c3ef70c241fe934bbcca",
-      "external_url": "https://open.spotify.com/track/1QIJivmbJu0ti0rTk1CujQ"
     },
     {
       "name": "Aaj Shanibar",
@@ -142,13 +128,6 @@
       "external_url": "https://open.spotify.com/track/5ukcdW4MPdIVbda5IXed1d"
     },
     {
-      "name": "Shibuya transfer",
-      "artist": "kuru",
-      "album": "Backstage hologram",
-      "image": "https://i.scdn.co/image/ab67616d0000b273858d1a7c08f66e43a7c12e63",
-      "external_url": "https://open.spotify.com/track/1eROUyolOlu29FFHoBPLmU"
-    },
-    {
       "name": "TF? (from GTAVI: The Album)",
       "artist": "Don Toliver",
       "album": "TF? (from GTAVI: The Album)",
@@ -163,18 +142,39 @@
       "external_url": "https://open.spotify.com/track/0DFKqhoeM3LGHTY4wIuS9V"
     },
     {
-      "name": "FW19",
-      "artist": "kuru",
-      "album": "Backstage hologram",
-      "image": "https://i.scdn.co/image/ab67616d0000b273858d1a7c08f66e43a7c12e63",
-      "external_url": "https://open.spotify.com/track/0FYh4CjkRzcPwrze8Kag8K"
+      "name": "Dance With Me (feat. elkan)",
+      "artist": "A Boogie Wit da Hoodie",
+      "album": "Grand Theft Auto VI: The Album",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
+      "external_url": "https://open.spotify.com/track/2gKi3NbZSf7aFjaQ3C94Yj"
     },
     {
-      "name": "I Been Young",
-      "artist": "George Clanton",
-      "album": "Ooh Rap I Ya",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f63203e1ddd367b69808f5bb",
-      "external_url": "https://open.spotify.com/track/1gRDj5L77TVphFS2AT0nh3"
+      "name": "You Blossom Like Sakura",
+      "artist": "thewholeworld",
+      "album": "Elevated Motion",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e952483597db48484fce4e6b",
+      "external_url": "https://open.spotify.com/track/3k73xs8bdbkI8yM4ez4Rdl"
+    },
+    {
+      "name": "speedbreak",
+      "artist": "KULAPHANTASY",
+      "album": "speedbreak",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d190500e34d5d8dc8d761a1e",
+      "external_url": "https://open.spotify.com/track/42KU0k67sbrS5jUKsnVdnS"
+    },
+    {
+      "name": "brand new",
+      "artist": "Yazida",
+      "album": "must-haves",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736daecf85da319518461f3803",
+      "external_url": "https://open.spotify.com/track/4tzwZq5w7HPm1ZQ4r9ZbmG"
+    },
+    {
+      "name": "Last Thing You Need (from GTAVI: The Album)",
+      "artist": "Morgan Wallen",
+      "album": "Last Thing You Need (from GTAVI: The Album)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273322b8ded39dc108536090089",
+      "external_url": "https://open.spotify.com/track/5qGziX9216V8hKJjGg8RtH"
     }
   ],
   "topArtists": [
@@ -191,20 +191,45 @@
       "external_url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
     },
     {
-      "name": "kuru",
-      "genres": [
-        "hyperpop"
-      ],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebdce73aca096d87ad51452cf8",
-      "external_url": "https://open.spotify.com/artist/1KJ5ZZBncdHtz60i3fiQYu"
-    },
-    {
       "name": "Playboi Carti",
       "genres": [
         "rage rap"
       ],
       "image": "https://i.scdn.co/image/ab6761610000e5ebba50ca67ffc3097f6ea1710a",
       "external_url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
+    },
+    {
+      "name": "Drake",
+      "genres": [
+        "rap"
+      ],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
+      "external_url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+    },
+    {
+      "name": "Destroy Lonely",
+      "genres": [
+        "rage rap"
+      ],
+      "image": "https://i.scdn.co/image/ab6761610000e5ebd4687f69ce1804bdbbc05517",
+      "external_url": "https://open.spotify.com/artist/1HPW4jeRjXBFRoUnSvBzoD"
+    },
+    {
+      "name": "OsamaSon",
+      "genres": [
+        "rage rap",
+        "underground hip hop"
+      ],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb74ed087d1fbfbebac0380649",
+      "external_url": "https://open.spotify.com/artist/0uj6QiPsPfK8ywLC7uwBE1"
+    },
+    {
+      "name": "Travis Scott",
+      "genres": [
+        "rap"
+      ],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb19c2790744c792d05570bb71",
+      "external_url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
     },
     {
       "name": "Lucy Bedroque",
@@ -217,30 +242,6 @@
       "external_url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O"
     },
     {
-      "name": "Drake",
-      "genres": [
-        "rap"
-      ],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
-      "external_url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
-    },
-    {
-      "name": "Travis Scott",
-      "genres": [
-        "rap"
-      ],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb19c2790744c792d05570bb71",
-      "external_url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
-    },
-    {
-      "name": "Destroy Lonely",
-      "genres": [
-        "rage rap"
-      ],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebd4687f69ce1804bdbbc05517",
-      "external_url": "https://open.spotify.com/artist/1HPW4jeRjXBFRoUnSvBzoD"
-    },
-    {
       "name": "KULAPHANTASY",
       "genres": [
         "experimental hip hop",
@@ -250,13 +251,12 @@
       "external_url": "https://open.spotify.com/artist/0h0owg66fumDOks3UBAkGz"
     },
     {
-      "name": "OsamaSon",
+      "name": "Ken Carson",
       "genres": [
-        "rage rap",
-        "underground hip hop"
+        "rage rap"
       ],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb74ed087d1fbfbebac0380649",
-      "external_url": "https://open.spotify.com/artist/0uj6QiPsPfK8ywLC7uwBE1"
+      "image": "https://i.scdn.co/image/ab6761610000e5eb35033cc5f61a8529cb15f1de",
+      "external_url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX"
     }
   ]
 }
