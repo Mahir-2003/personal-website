@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T01:59:03.192Z",
+  "lastUpdated": "2026-12-16T16:48:16.830Z",
   "topTracks": [
     {
       "name": "AHH YEA",
@@ -44,20 +44,6 @@
       "external_url": "https://open.spotify.com/track/3tJwazgzs1oyFeBZboDczp"
     },
     {
-      "name": "No pyjamas",
-      "artist": "Say Now",
-      "album": "Say what you see",
-      "image": "https://i.scdn.co/image/ab67616d0000b273b13ed9a531add25f5bd0ba34",
-      "external_url": "https://open.spotify.com/track/50PRuiydKQrJ0qnsafWX7P"
-    },
-    {
-      "name": "Met my match",
-      "artist": "Say Now",
-      "album": "Met my match",
-      "image": "https://i.scdn.co/image/ab67616d0000b27377974b92208cc63b1cdde2ae",
-      "external_url": "https://open.spotify.com/track/6DgMjSTiKodctEfV68Azlf"
-    },
-    {
       "name": "Sexy Magic (from GTAVI: The Album)",
       "artist": "CA7RIEL & Paco Amoroso",
       "album": "Sexy Magic (from GTAVI: The Album)",
@@ -65,11 +51,11 @@
       "external_url": "https://open.spotify.com/track/62hqNk13CuFLOpCw1cPMAF"
     },
     {
-      "name": "FACT 2",
-      "artist": "POiSON GiRL FRiEND",
-      "album": "MELTING MOMENT",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f78bb04e337eb2cb5e249cb4",
-      "external_url": "https://open.spotify.com/track/6TsPjwYTD7nDTvpIQdi6qc"
+      "name": "Met my match",
+      "artist": "Say Now",
+      "album": "Met my match",
+      "image": "https://i.scdn.co/image/ab67616d0000b27377974b92208cc63b1cdde2ae",
+      "external_url": "https://open.spotify.com/track/6DgMjSTiKodctEfV68Azlf"
     },
     {
       "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
@@ -91,6 +77,13 @@
       "album": "NITROUS",
       "image": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
       "external_url": "https://open.spotify.com/track/25xNxa7LkYxny76ilv1ap6"
+    },
+    {
+      "name": "No pyjamas",
+      "artist": "Say Now",
+      "album": "Say what you see",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b13ed9a531add25f5bd0ba34",
+      "external_url": "https://open.spotify.com/track/50PRuiydKQrJ0qnsafWX7P"
     },
     {
       "name": "Aaj Shanibar",
@@ -156,13 +149,6 @@
       "external_url": "https://open.spotify.com/track/3k73xs8bdbkI8yM4ez4Rdl"
     },
     {
-      "name": "speedbreak",
-      "artist": "KULAPHANTASY",
-      "album": "speedbreak",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d190500e34d5d8dc8d761a1e",
-      "external_url": "https://open.spotify.com/track/42KU0k67sbrS5jUKsnVdnS"
-    },
-    {
       "name": "brand new",
       "artist": "Yazida",
       "album": "must-haves",
@@ -175,6 +161,20 @@
       "album": "Last Thing You Need (from GTAVI: The Album)",
       "image": "https://i.scdn.co/image/ab67616d0000b273322b8ded39dc108536090089",
       "external_url": "https://open.spotify.com/track/5qGziX9216V8hKJjGg8RtH"
+    },
+    {
+      "name": "Waves",
+      "artist": "Division Street",
+      "album": "Waves",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736b7defd4dbb183f39e0f3805",
+      "external_url": "https://open.spotify.com/track/6aLxlYoVyvLYiBK1mqrGcG"
+    },
+    {
+      "name": "WAKIN UP FLEX (from GTAVI: The Album)",
+      "artist": "Young Thug",
+      "album": "WAKIN UP FLEX (from GTAVI: The Album)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273628294c058e75dae1eef6133",
+      "external_url": "https://open.spotify.com/track/6eLaE9KmhmPGzRvdKetHM2"
     }
   ],
   "topArtists": [
@@ -185,18 +185,18 @@
       "external_url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
     },
     {
-      "name": "Say Now",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb44c56eaaf4f80263ec02248a",
-      "external_url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
-    },
-    {
       "name": "Playboi Carti",
       "genres": [
         "rage rap"
       ],
       "image": "https://i.scdn.co/image/ab6761610000e5ebba50ca67ffc3097f6ea1710a",
       "external_url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
+    },
+    {
+      "name": "Say Now",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb44c56eaaf4f80263ec02248a",
+      "external_url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
     },
     {
       "name": "Drake",
@@ -213,15 +213,6 @@
       ],
       "image": "https://i.scdn.co/image/ab6761610000e5ebd4687f69ce1804bdbbc05517",
       "external_url": "https://open.spotify.com/artist/1HPW4jeRjXBFRoUnSvBzoD"
-    },
-    {
-      "name": "OsamaSon",
-      "genres": [
-        "rage rap",
-        "underground hip hop"
-      ],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb74ed087d1fbfbebac0380649",
-      "external_url": "https://open.spotify.com/artist/0uj6QiPsPfK8ywLC7uwBE1"
     },
     {
       "name": "Travis Scott",
@@ -242,21 +233,29 @@
       "external_url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O"
     },
     {
-      "name": "KULAPHANTASY",
-      "genres": [
-        "experimental hip hop",
-        "hyperpop"
-      ],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebea6694bc4f8d3bc746bc8eb2",
-      "external_url": "https://open.spotify.com/artist/0h0owg66fumDOks3UBAkGz"
-    },
-    {
       "name": "Ken Carson",
       "genres": [
         "rage rap"
       ],
       "image": "https://i.scdn.co/image/ab6761610000e5eb35033cc5f61a8529cb15f1de",
       "external_url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX"
+    },
+    {
+      "name": "kuru",
+      "genres": [
+        "hyperpop"
+      ],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb622b944c6c31fde51c5e2ab9",
+      "external_url": "https://open.spotify.com/artist/1KJ5ZZBncdHtz60i3fiQYu"
+    },
+    {
+      "name": "Future",
+      "genres": [
+        "rap",
+        "trap"
+      ],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb2c472c891062acb4f3068583",
+      "external_url": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
     }
   ]
 }
