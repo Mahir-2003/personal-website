@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T16:48:16.830Z",
+  "lastUpdated": "2026-12-17T12:33:01.791Z",
   "topTracks": [
     {
       "name": "AHH YEA",
@@ -114,18 +114,18 @@
       "external_url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb"
     },
     {
-      "name": "Cloud 9",
-      "artist": "Tinashe",
-      "album": "Popstar",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf",
-      "external_url": "https://open.spotify.com/track/5ukcdW4MPdIVbda5IXed1d"
-    },
-    {
       "name": "TF? (from GTAVI: The Album)",
       "artist": "Don Toliver",
       "album": "TF? (from GTAVI: The Album)",
       "image": "https://i.scdn.co/image/ab67616d0000b273bbc6e8e1ed42734d00e37ac0",
       "external_url": "https://open.spotify.com/track/5W73OtEOh5QPw3GpUwZ4mI"
+    },
+    {
+      "name": "Cloud 9",
+      "artist": "Tinashe",
+      "album": "Popstar",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf",
+      "external_url": "https://open.spotify.com/track/5ukcdW4MPdIVbda5IXed1d"
     },
     {
       "name": "XY",
@@ -140,13 +140,6 @@
       "album": "Grand Theft Auto VI: The Album",
       "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
       "external_url": "https://open.spotify.com/track/2gKi3NbZSf7aFjaQ3C94Yj"
-    },
-    {
-      "name": "You Blossom Like Sakura",
-      "artist": "thewholeworld",
-      "album": "Elevated Motion",
-      "image": "https://i.scdn.co/image/ab67616d0000b273e952483597db48484fce4e6b",
-      "external_url": "https://open.spotify.com/track/3k73xs8bdbkI8yM4ez4Rdl"
     },
     {
       "name": "brand new",
@@ -175,6 +168,13 @@
       "album": "WAKIN UP FLEX (from GTAVI: The Album)",
       "image": "https://i.scdn.co/image/ab67616d0000b273628294c058e75dae1eef6133",
       "external_url": "https://open.spotify.com/track/6eLaE9KmhmPGzRvdKetHM2"
+    },
+    {
+      "name": "BACKWARDS",
+      "artist": "RUNNER BOY",
+      "album": "BACKWARDS",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c1cabaa85753a494936d3edc",
+      "external_url": "https://open.spotify.com/track/7zuSn410s3z8Ki7iuO6ZSO"
     }
   ],
   "topArtists": [
@@ -183,6 +183,14 @@
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb95ef459a84c75fbdc20a070c",
       "external_url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+    },
+    {
+      "name": "Drake",
+      "genres": [
+        "rap"
+      ],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
+      "external_url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
     },
     {
       "name": "Playboi Carti",
@@ -197,14 +205,6 @@
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb44c56eaaf4f80263ec02248a",
       "external_url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
-    },
-    {
-      "name": "Drake",
-      "genres": [
-        "rap"
-      ],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
-      "external_url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
     },
     {
       "name": "Destroy Lonely",
@@ -229,7 +229,7 @@
         "rage rap",
         "cloud rap"
       ],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb100cfd4653979ed518fbf28f",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb9803c5232720ce1f024ca93f",
       "external_url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O"
     },
     {
