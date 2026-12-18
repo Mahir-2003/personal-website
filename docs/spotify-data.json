@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T12:33:01.791Z",
+  "lastUpdated": "2026-12-18T12:08:24.050Z",
   "topTracks": [
     {
       "name": "AHH YEA",
@@ -35,6 +35,13 @@
       "album": "RHYNO (from GTAVI: The Album)",
       "image": "https://i.scdn.co/image/ab67616d0000b2731df7da7e2f1430731f1db26c",
       "external_url": "https://open.spotify.com/track/2QrLrUqdSg5njDVEqq5QFp"
+    },
+    {
+      "name": "Privileged Rappers",
+      "artist": "Drake",
+      "album": "Her Loss",
+      "image": "https://i.scdn.co/image/ab67616d0000b27302854a7060fccc1a66a4b5ad",
+      "external_url": "https://open.spotify.com/track/7l2nxyx7IkBX5orhkALg0V"
     },
     {
       "name": "Blowing Emotions",
@@ -100,6 +107,13 @@
       "external_url": "https://open.spotify.com/track/2NnVx5oq7NJTn1ofKYxfvW"
     },
     {
+      "name": "Take Off!",
+      "artist": "A.L.I.S.O.N",
+      "album": "Stargazing/Take Off!",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738e766f506b6186136e85add4",
+      "external_url": "https://open.spotify.com/track/2Orcnd1tccGAIUfbRojSlb"
+    },
+    {
       "name": "CENTERSTAGE (feat. Roy Blair)",
       "artist": "Don Toliver",
       "album": "NITROUS",
@@ -161,20 +175,6 @@
       "album": "Waves",
       "image": "https://i.scdn.co/image/ab67616d0000b2736b7defd4dbb183f39e0f3805",
       "external_url": "https://open.spotify.com/track/6aLxlYoVyvLYiBK1mqrGcG"
-    },
-    {
-      "name": "WAKIN UP FLEX (from GTAVI: The Album)",
-      "artist": "Young Thug",
-      "album": "WAKIN UP FLEX (from GTAVI: The Album)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273628294c058e75dae1eef6133",
-      "external_url": "https://open.spotify.com/track/6eLaE9KmhmPGzRvdKetHM2"
-    },
-    {
-      "name": "BACKWARDS",
-      "artist": "RUNNER BOY",
-      "album": "BACKWARDS",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c1cabaa85753a494936d3edc",
-      "external_url": "https://open.spotify.com/track/7zuSn410s3z8Ki7iuO6ZSO"
     }
   ],
   "topArtists": [
@@ -183,6 +183,14 @@
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb95ef459a84c75fbdc20a070c",
       "external_url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+    },
+    {
+      "name": "Destroy Lonely",
+      "genres": [
+        "rage rap"
+      ],
+      "image": "https://i.scdn.co/image/ab6761610000e5ebd4687f69ce1804bdbbc05517",
+      "external_url": "https://open.spotify.com/artist/1HPW4jeRjXBFRoUnSvBzoD"
     },
     {
       "name": "Drake",
@@ -207,20 +215,20 @@
       "external_url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
     },
     {
-      "name": "Destroy Lonely",
-      "genres": [
-        "rage rap"
-      ],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebd4687f69ce1804bdbbc05517",
-      "external_url": "https://open.spotify.com/artist/1HPW4jeRjXBFRoUnSvBzoD"
-    },
-    {
       "name": "Travis Scott",
       "genres": [
         "rap"
       ],
       "image": "https://i.scdn.co/image/ab6761610000e5eb19c2790744c792d05570bb71",
       "external_url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+    },
+    {
+      "name": "Ken Carson",
+      "genres": [
+        "rage rap"
+      ],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb35033cc5f61a8529cb15f1de",
+      "external_url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX"
     },
     {
       "name": "Lucy Bedroque",
@@ -233,14 +241,6 @@
       "external_url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O"
     },
     {
-      "name": "Ken Carson",
-      "genres": [
-        "rage rap"
-      ],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb35033cc5f61a8529cb15f1de",
-      "external_url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX"
-    },
-    {
       "name": "kuru",
       "genres": [
         "hyperpop"
@@ -251,8 +251,7 @@
     {
       "name": "Future",
       "genres": [
-        "rap",
-        "trap"
+        "rap"
       ],
       "image": "https://i.scdn.co/image/ab6761610000e5eb2c472c891062acb4f3068583",
       "external_url": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
