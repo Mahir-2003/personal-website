@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T12:08:24.050Z",
+  "lastUpdated": "2026-12-19T11:37:07.025Z",
   "topTracks": [
     {
       "name": "AHH YEA",
@@ -93,13 +93,6 @@
       "external_url": "https://open.spotify.com/track/50PRuiydKQrJ0qnsafWX7P"
     },
     {
-      "name": "Aaj Shanibar",
-      "artist": "Rupa",
-      "album": "Disco Jazz",
-      "image": "https://i.scdn.co/image/ab67616d0000b27333ba10ea93facb1819ab53d4",
-      "external_url": "https://open.spotify.com/track/31KWQUc0jo0qjZeqduEovA"
-    },
-    {
       "name": "Party With The Boys",
       "artist": "Don Toliver",
       "album": "NITROUS",
@@ -149,11 +142,25 @@
       "external_url": "https://open.spotify.com/track/0DFKqhoeM3LGHTY4wIuS9V"
     },
     {
+      "name": "Amanogawa",
+      "artist": "Susumu Yokota",
+      "album": "Image 1983 - 1998",
+      "image": "https://i.scdn.co/image/ab67616d0000b273158f04e5af0516520ab0eb71",
+      "external_url": "https://open.spotify.com/track/2BnVjXTKGlDgBw6QMWuXOw"
+    },
+    {
       "name": "Dance With Me (feat. elkan)",
       "artist": "A Boogie Wit da Hoodie",
       "album": "Grand Theft Auto VI: The Album",
       "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
       "external_url": "https://open.spotify.com/track/2gKi3NbZSf7aFjaQ3C94Yj"
+    },
+    {
+      "name": "Notice",
+      "artist": "Moe Shop",
+      "album": "Moe Moe",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735fcd8144ff007592c8018cd7",
+      "external_url": "https://open.spotify.com/track/4n0sVfRnd0UJsqcbPj7GqN"
     },
     {
       "name": "brand new",
@@ -168,13 +175,6 @@
       "album": "Last Thing You Need (from GTAVI: The Album)",
       "image": "https://i.scdn.co/image/ab67616d0000b273322b8ded39dc108536090089",
       "external_url": "https://open.spotify.com/track/5qGziX9216V8hKJjGg8RtH"
-    },
-    {
-      "name": "Waves",
-      "artist": "Division Street",
-      "album": "Waves",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736b7defd4dbb183f39e0f3805",
-      "external_url": "https://open.spotify.com/track/6aLxlYoVyvLYiBK1mqrGcG"
     }
   ],
   "topArtists": [
