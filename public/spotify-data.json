@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-19T11:37:07.025Z",
+  "lastUpdated": "2026-12-20T11:45:11.337Z",
   "topTracks": [
-    {
-      "name": "AHH YEA",
-      "artist": "Playboi Carti",
-      "album": "Grand Theft Auto VI: The Album",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
-      "external_url": "https://open.spotify.com/track/5tLZfwzwK8KxoBsNwbNFDI"
-    },
     {
       "name": "Hot & talking",
       "artist": "Say Now",
       "album": "Hot & talking",
       "image": "https://i.scdn.co/image/ab67616d0000b273374c61b2c7776a61535e2e98",
       "external_url": "https://open.spotify.com/track/2P9AVxACR93BZDs3l79cfl"
+    },
+    {
+      "name": "AHH YEA",
+      "artist": "Playboi Carti",
+      "album": "Grand Theft Auto VI: The Album",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
+      "external_url": "https://open.spotify.com/track/5tLZfwzwK8KxoBsNwbNFDI"
     },
     {
       "name": "eradicate",
@@ -30,13 +30,6 @@
       "external_url": "https://open.spotify.com/track/35isuIu77UMkiliI8q8xvN"
     },
     {
-      "name": "RHYNO (from GTAVI: The Album)",
-      "artist": "Travis Scott",
-      "album": "RHYNO (from GTAVI: The Album)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2731df7da7e2f1430731f1db26c",
-      "external_url": "https://open.spotify.com/track/2QrLrUqdSg5njDVEqq5QFp"
-    },
-    {
       "name": "Privileged Rappers",
       "artist": "Drake",
       "album": "Her Loss",
@@ -51,11 +44,11 @@
       "external_url": "https://open.spotify.com/track/3tJwazgzs1oyFeBZboDczp"
     },
     {
-      "name": "Sexy Magic (from GTAVI: The Album)",
-      "artist": "CA7RIEL & Paco Amoroso",
-      "album": "Sexy Magic (from GTAVI: The Album)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273428173abda5ff463c0a8c27d",
-      "external_url": "https://open.spotify.com/track/62hqNk13CuFLOpCw1cPMAF"
+      "name": "RHYNO (from GTAVI: The Album)",
+      "artist": "Travis Scott",
+      "album": "RHYNO (from GTAVI: The Album)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731df7da7e2f1430731f1db26c",
+      "external_url": "https://open.spotify.com/track/2QrLrUqdSg5njDVEqq5QFp"
     },
     {
       "name": "Met my match",
@@ -72,11 +65,25 @@
       "external_url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo"
     },
     {
+      "name": "Sexy Magic (from GTAVI: The Album)",
+      "artist": "CA7RIEL & Paco Amoroso",
+      "album": "Sexy Magic (from GTAVI: The Album)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273428173abda5ff463c0a8c27d",
+      "external_url": "https://open.spotify.com/track/62hqNk13CuFLOpCw1cPMAF"
+    },
+    {
       "name": "Too Fast 4 You!",
       "artist": "OsamaSon",
       "album": "Too Fast 4 You!",
       "image": "https://i.scdn.co/image/ab67616d0000b273586ca23561aae2b985e60499",
       "external_url": "https://open.spotify.com/track/42RI8FkS5TUUh2WgCnlZ4C"
+    },
+    {
+      "name": "Cloud 9",
+      "artist": "Tinashe",
+      "album": "Popstar",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf",
+      "external_url": "https://open.spotify.com/track/5ukcdW4MPdIVbda5IXed1d"
     },
     {
       "name": "Crème Brûlée (feat. YoungBoy Never Broke Again)",
@@ -121,20 +128,6 @@
       "external_url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb"
     },
     {
-      "name": "TF? (from GTAVI: The Album)",
-      "artist": "Don Toliver",
-      "album": "TF? (from GTAVI: The Album)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273bbc6e8e1ed42734d00e37ac0",
-      "external_url": "https://open.spotify.com/track/5W73OtEOh5QPw3GpUwZ4mI"
-    },
-    {
-      "name": "Cloud 9",
-      "artist": "Tinashe",
-      "album": "Popstar",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf",
-      "external_url": "https://open.spotify.com/track/5ukcdW4MPdIVbda5IXed1d"
-    },
-    {
       "name": "XY",
       "artist": "Feng",
       "album": "What The Feng",
@@ -147,13 +140,6 @@
       "album": "Image 1983 - 1998",
       "image": "https://i.scdn.co/image/ab67616d0000b273158f04e5af0516520ab0eb71",
       "external_url": "https://open.spotify.com/track/2BnVjXTKGlDgBw6QMWuXOw"
-    },
-    {
-      "name": "Dance With Me (feat. elkan)",
-      "artist": "A Boogie Wit da Hoodie",
-      "album": "Grand Theft Auto VI: The Album",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
-      "external_url": "https://open.spotify.com/track/2gKi3NbZSf7aFjaQ3C94Yj"
     },
     {
       "name": "Notice",
@@ -170,11 +156,25 @@
       "external_url": "https://open.spotify.com/track/4tzwZq5w7HPm1ZQ4r9ZbmG"
     },
     {
-      "name": "Last Thing You Need (from GTAVI: The Album)",
-      "artist": "Morgan Wallen",
-      "album": "Last Thing You Need (from GTAVI: The Album)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273322b8ded39dc108536090089",
-      "external_url": "https://open.spotify.com/track/5qGziX9216V8hKJjGg8RtH"
+      "name": "Waves",
+      "artist": "Division Street",
+      "album": "Waves",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736b7defd4dbb183f39e0f3805",
+      "external_url": "https://open.spotify.com/track/6aLxlYoVyvLYiBK1mqrGcG"
+    },
+    {
+      "name": "BACKWARDS",
+      "artist": "RUNNER BOY",
+      "album": "BACKWARDS",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c1cabaa85753a494936d3edc",
+      "external_url": "https://open.spotify.com/track/7zuSn410s3z8Ki7iuO6ZSO"
+    },
+    {
+      "name": "OLYMPIAN",
+      "artist": "Playboi Carti",
+      "album": "MUSIC",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736b219c8d8462bfe254a20469",
+      "external_url": "https://open.spotify.com/track/4uoADk7q83CHvXHW3k1etM"
     }
   ],
   "topArtists": [
@@ -215,14 +215,6 @@
       "external_url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
     },
     {
-      "name": "Travis Scott",
-      "genres": [
-        "rap"
-      ],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb19c2790744c792d05570bb71",
-      "external_url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
-    },
-    {
       "name": "Ken Carson",
       "genres": [
         "rage rap"
@@ -249,12 +241,20 @@
       "external_url": "https://open.spotify.com/artist/1KJ5ZZBncdHtz60i3fiQYu"
     },
     {
-      "name": "Future",
+      "name": "Travis Scott",
       "genres": [
         "rap"
       ],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb2c472c891062acb4f3068583",
-      "external_url": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+      "image": "https://i.scdn.co/image/ab6761610000e5eb19c2790744c792d05570bb71",
+      "external_url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+    },
+    {
+      "name": "Slayyyter",
+      "genres": [
+        "hyperpop"
+      ],
+      "image": "https://i.scdn.co/image/ab6761610000e5ebd475efee7c254f7e77a2d306",
+      "external_url": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC"
     }
   ]
 }
