@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T11:45:11.337Z",
+  "lastUpdated": "2026-12-21T14:29:47.162Z",
   "topTracks": [
     {
       "name": "Hot & talking",
@@ -23,6 +23,13 @@
       "external_url": "https://open.spotify.com/track/0eudKExxZrQIO4Ay6TagpL"
     },
     {
+      "name": "Melatonin",
+      "artist": "Tinashe",
+      "album": "Popstar",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf",
+      "external_url": "https://open.spotify.com/track/09VMgxIhiWqEyI9JQQIr55"
+    },
+    {
       "name": "Pillow",
       "artist": "Say Now",
       "album": "Say what you see",
@@ -37,11 +44,11 @@
       "external_url": "https://open.spotify.com/track/7l2nxyx7IkBX5orhkALg0V"
     },
     {
-      "name": "Blowing Emotions",
-      "artist": "Nine Vicious",
-      "album": "EMOTIONS",
-      "image": "https://i.scdn.co/image/ab67616d0000b2739382b279fa552e0fae460a85",
-      "external_url": "https://open.spotify.com/track/3tJwazgzs1oyFeBZboDczp"
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "artist": "Don Toliver",
+      "album": "NITROUS",
+      "image": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
+      "external_url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo"
     },
     {
       "name": "RHYNO (from GTAVI: The Album)",
@@ -51,18 +58,25 @@
       "external_url": "https://open.spotify.com/track/2QrLrUqdSg5njDVEqq5QFp"
     },
     {
-      "name": "Met my match",
-      "artist": "Say Now",
-      "album": "Met my match",
-      "image": "https://i.scdn.co/image/ab67616d0000b27377974b92208cc63b1cdde2ae",
-      "external_url": "https://open.spotify.com/track/6DgMjSTiKodctEfV68Azlf"
+      "name": "Blowing Emotions",
+      "artist": "Nine Vicious",
+      "album": "EMOTIONS",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739382b279fa552e0fae460a85",
+      "external_url": "https://open.spotify.com/track/3tJwazgzs1oyFeBZboDczp"
     },
     {
-      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
-      "artist": "Don Toliver",
-      "album": "NITROUS",
-      "image": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
-      "external_url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo"
+      "name": "Burn This Shit Down (from GTAVI: The Album)",
+      "artist": "Travis Scott",
+      "album": "Burn This Shit Down (from GTAVI: The Album)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
+      "external_url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb"
+    },
+    {
+      "name": "Cloud 9",
+      "artist": "Tinashe",
+      "album": "Popstar",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf",
+      "external_url": "https://open.spotify.com/track/5ukcdW4MPdIVbda5IXed1d"
     },
     {
       "name": "Sexy Magic (from GTAVI: The Album)",
@@ -72,18 +86,18 @@
       "external_url": "https://open.spotify.com/track/62hqNk13CuFLOpCw1cPMAF"
     },
     {
+      "name": "Met my match",
+      "artist": "Say Now",
+      "album": "Met my match",
+      "image": "https://i.scdn.co/image/ab67616d0000b27377974b92208cc63b1cdde2ae",
+      "external_url": "https://open.spotify.com/track/6DgMjSTiKodctEfV68Azlf"
+    },
+    {
       "name": "Too Fast 4 You!",
       "artist": "OsamaSon",
       "album": "Too Fast 4 You!",
       "image": "https://i.scdn.co/image/ab67616d0000b273586ca23561aae2b985e60499",
       "external_url": "https://open.spotify.com/track/42RI8FkS5TUUh2WgCnlZ4C"
-    },
-    {
-      "name": "Cloud 9",
-      "artist": "Tinashe",
-      "album": "Popstar",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf",
-      "external_url": "https://open.spotify.com/track/5ukcdW4MPdIVbda5IXed1d"
     },
     {
       "name": "Crème Brûlée (feat. YoungBoy Never Broke Again)",
@@ -107,13 +121,6 @@
       "external_url": "https://open.spotify.com/track/2NnVx5oq7NJTn1ofKYxfvW"
     },
     {
-      "name": "Take Off!",
-      "artist": "A.L.I.S.O.N",
-      "album": "Stargazing/Take Off!",
-      "image": "https://i.scdn.co/image/ab67616d0000b2738e766f506b6186136e85add4",
-      "external_url": "https://open.spotify.com/track/2Orcnd1tccGAIUfbRojSlb"
-    },
-    {
       "name": "CENTERSTAGE (feat. Roy Blair)",
       "artist": "Don Toliver",
       "album": "NITROUS",
@@ -121,11 +128,11 @@
       "external_url": "https://open.spotify.com/track/2i5lgqIvDL1zbt4csn7QLB"
     },
     {
-      "name": "Burn This Shit Down (from GTAVI: The Album)",
-      "artist": "Travis Scott",
-      "album": "Burn This Shit Down (from GTAVI: The Album)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
-      "external_url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb"
+      "name": "Take Off!",
+      "artist": "A.L.I.S.O.N",
+      "album": "Stargazing/Take Off!",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738e766f506b6186136e85add4",
+      "external_url": "https://open.spotify.com/track/2Orcnd1tccGAIUfbRojSlb"
     },
     {
       "name": "XY",
@@ -133,6 +140,13 @@
       "album": "What The Feng",
       "image": "https://i.scdn.co/image/ab67616d0000b273a6e39c6ec1a545be8c4502ed",
       "external_url": "https://open.spotify.com/track/0DFKqhoeM3LGHTY4wIuS9V"
+    },
+    {
+      "name": "Are You In Love?",
+      "artist": "Don Toliver",
+      "album": "NITROUS",
+      "image": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
+      "external_url": "https://open.spotify.com/track/1QsqM8jQcsPzR7exOTKFkw"
     },
     {
       "name": "Amanogawa",
@@ -156,25 +170,11 @@
       "external_url": "https://open.spotify.com/track/4tzwZq5w7HPm1ZQ4r9ZbmG"
     },
     {
-      "name": "Waves",
-      "artist": "Division Street",
-      "album": "Waves",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736b7defd4dbb183f39e0f3805",
-      "external_url": "https://open.spotify.com/track/6aLxlYoVyvLYiBK1mqrGcG"
-    },
-    {
-      "name": "BACKWARDS",
-      "artist": "RUNNER BOY",
-      "album": "BACKWARDS",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c1cabaa85753a494936d3edc",
-      "external_url": "https://open.spotify.com/track/7zuSn410s3z8Ki7iuO6ZSO"
-    },
-    {
-      "name": "OLYMPIAN",
-      "artist": "Playboi Carti",
-      "album": "MUSIC",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736b219c8d8462bfe254a20469",
-      "external_url": "https://open.spotify.com/track/4uoADk7q83CHvXHW3k1etM"
+      "name": "FACT 2",
+      "artist": "POiSON GiRL FRiEND",
+      "album": "MELTING MOMENT",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f78bb04e337eb2cb5e249cb4",
+      "external_url": "https://open.spotify.com/track/6TsPjwYTD7nDTvpIQdi6qc"
     }
   ],
   "topArtists": [
@@ -191,6 +191,14 @@
       ],
       "image": "https://i.scdn.co/image/ab6761610000e5ebd4687f69ce1804bdbbc05517",
       "external_url": "https://open.spotify.com/artist/1HPW4jeRjXBFRoUnSvBzoD"
+    },
+    {
+      "name": "Tinashe",
+      "genres": [
+        "alternative r&b"
+      ],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb2aa31460f72545bb40d3fdd7",
+      "external_url": "https://open.spotify.com/artist/0NIIxcxNHmOoyBx03SfTCD"
     },
     {
       "name": "Drake",
@@ -233,14 +241,6 @@
       "external_url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O"
     },
     {
-      "name": "kuru",
-      "genres": [
-        "hyperpop"
-      ],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb622b944c6c31fde51c5e2ab9",
-      "external_url": "https://open.spotify.com/artist/1KJ5ZZBncdHtz60i3fiQYu"
-    },
-    {
       "name": "Travis Scott",
       "genres": [
         "rap"
@@ -249,12 +249,12 @@
       "external_url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
     },
     {
-      "name": "Slayyyter",
+      "name": "kuru",
       "genres": [
         "hyperpop"
       ],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebd475efee7c254f7e77a2d306",
-      "external_url": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC"
+      "image": "https://i.scdn.co/image/ab6761610000e5eb622b944c6c31fde51c5e2ab9",
+      "external_url": "https://open.spotify.com/artist/1KJ5ZZBncdHtz60i3fiQYu"
     }
   ]
 }
