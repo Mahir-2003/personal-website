@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T14:29:47.162Z",
+  "lastUpdated": "2026-12-22T13:38:16.447Z",
   "topTracks": [
     {
       "name": "Hot & talking",
@@ -23,6 +23,13 @@
       "external_url": "https://open.spotify.com/track/0eudKExxZrQIO4Ay6TagpL"
     },
     {
+      "name": "Privileged Rappers",
+      "artist": "Drake",
+      "album": "Her Loss",
+      "image": "https://i.scdn.co/image/ab67616d0000b27302854a7060fccc1a66a4b5ad",
+      "external_url": "https://open.spotify.com/track/7l2nxyx7IkBX5orhkALg0V"
+    },
+    {
       "name": "Melatonin",
       "artist": "Tinashe",
       "album": "Popstar",
@@ -35,13 +42,6 @@
       "album": "Say what you see",
       "image": "https://i.scdn.co/image/ab67616d0000b273b13ed9a531add25f5bd0ba34",
       "external_url": "https://open.spotify.com/track/35isuIu77UMkiliI8q8xvN"
-    },
-    {
-      "name": "Privileged Rappers",
-      "artist": "Drake",
-      "album": "Her Loss",
-      "image": "https://i.scdn.co/image/ab67616d0000b27302854a7060fccc1a66a4b5ad",
-      "external_url": "https://open.spotify.com/track/7l2nxyx7IkBX5orhkALg0V"
     },
     {
       "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
@@ -65,18 +65,18 @@
       "external_url": "https://open.spotify.com/track/3tJwazgzs1oyFeBZboDczp"
     },
     {
-      "name": "Burn This Shit Down (from GTAVI: The Album)",
-      "artist": "Travis Scott",
-      "album": "Burn This Shit Down (from GTAVI: The Album)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
-      "external_url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb"
-    },
-    {
       "name": "Cloud 9",
       "artist": "Tinashe",
       "album": "Popstar",
       "image": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf",
       "external_url": "https://open.spotify.com/track/5ukcdW4MPdIVbda5IXed1d"
+    },
+    {
+      "name": "Burn This Shit Down (from GTAVI: The Album)",
+      "artist": "Travis Scott",
+      "album": "Burn This Shit Down (from GTAVI: The Album)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
+      "external_url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb"
     },
     {
       "name": "Sexy Magic (from GTAVI: The Album)",
@@ -135,11 +135,25 @@
       "external_url": "https://open.spotify.com/track/2Orcnd1tccGAIUfbRojSlb"
     },
     {
+      "name": "FACT 2",
+      "artist": "POiSON GiRL FRiEND",
+      "album": "MELTING MOMENT",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f78bb04e337eb2cb5e249cb4",
+      "external_url": "https://open.spotify.com/track/6TsPjwYTD7nDTvpIQdi6qc"
+    },
+    {
       "name": "XY",
       "artist": "Feng",
       "album": "What The Feng",
       "image": "https://i.scdn.co/image/ab67616d0000b273a6e39c6ec1a545be8c4502ed",
       "external_url": "https://open.spotify.com/track/0DFKqhoeM3LGHTY4wIuS9V"
+    },
+    {
+      "name": "Crash Out",
+      "artist": "Tinashe",
+      "album": "Popstar",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf",
+      "external_url": "https://open.spotify.com/track/0Rt3ejQiStGoqH7yQDXSQI"
     },
     {
       "name": "Are You In Love?",
@@ -161,20 +175,6 @@
       "album": "Moe Moe",
       "image": "https://i.scdn.co/image/ab67616d0000b2735fcd8144ff007592c8018cd7",
       "external_url": "https://open.spotify.com/track/4n0sVfRnd0UJsqcbPj7GqN"
-    },
-    {
-      "name": "brand new",
-      "artist": "Yazida",
-      "album": "must-haves",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736daecf85da319518461f3803",
-      "external_url": "https://open.spotify.com/track/4tzwZq5w7HPm1ZQ4r9ZbmG"
-    },
-    {
-      "name": "FACT 2",
-      "artist": "POiSON GiRL FRiEND",
-      "album": "MELTING MOMENT",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f78bb04e337eb2cb5e249cb4",
-      "external_url": "https://open.spotify.com/track/6TsPjwYTD7nDTvpIQdi6qc"
     }
   ],
   "topArtists": [
