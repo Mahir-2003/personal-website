@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T13:15:36.783Z",
+  "lastUpdated": "2026-12-24T13:25:28.080Z",
   "topTracks": [
     {
       "name": "Hot & talking",
@@ -14,13 +14,6 @@
       "album": "Grand Theft Auto VI: The Album",
       "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
       "external_url": "https://open.spotify.com/track/5tLZfwzwK8KxoBsNwbNFDI"
-    },
-    {
-      "name": "eradicate",
-      "artist": "KULAPHANTASY",
-      "album": "eradicate",
-      "image": "https://i.scdn.co/image/ab67616d0000b273e3acf3c81280a86e081199bf",
-      "external_url": "https://open.spotify.com/track/0eudKExxZrQIO4Ay6TagpL"
     },
     {
       "name": "Privileged Rappers",
@@ -51,18 +44,18 @@
       "external_url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo"
     },
     {
-      "name": "RHYNO (from GTAVI: The Album)",
-      "artist": "Travis Scott",
-      "album": "RHYNO (from GTAVI: The Album)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2731df7da7e2f1430731f1db26c",
-      "external_url": "https://open.spotify.com/track/2QrLrUqdSg5njDVEqq5QFp"
-    },
-    {
       "name": "Blowing Emotions",
       "artist": "Nine Vicious",
       "album": "EMOTIONS",
       "image": "https://i.scdn.co/image/ab67616d0000b2739382b279fa552e0fae460a85",
       "external_url": "https://open.spotify.com/track/3tJwazgzs1oyFeBZboDczp"
+    },
+    {
+      "name": "eradicate",
+      "artist": "KULAPHANTASY",
+      "album": "eradicate",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e3acf3c81280a86e081199bf",
+      "external_url": "https://open.spotify.com/track/0eudKExxZrQIO4Ay6TagpL"
     },
     {
       "name": "Cloud 9",
@@ -72,25 +65,18 @@
       "external_url": "https://open.spotify.com/track/5ukcdW4MPdIVbda5IXed1d"
     },
     {
-      "name": "Burn This Shit Down (from GTAVI: The Album)",
-      "artist": "Travis Scott",
-      "album": "Burn This Shit Down (from GTAVI: The Album)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
-      "external_url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb"
-    },
-    {
-      "name": "Sexy Magic (from GTAVI: The Album)",
-      "artist": "CA7RIEL & Paco Amoroso",
-      "album": "Sexy Magic (from GTAVI: The Album)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273428173abda5ff463c0a8c27d",
-      "external_url": "https://open.spotify.com/track/62hqNk13CuFLOpCw1cPMAF"
-    },
-    {
       "name": "Met my match",
       "artist": "Say Now",
       "album": "Met my match",
       "image": "https://i.scdn.co/image/ab67616d0000b27377974b92208cc63b1cdde2ae",
       "external_url": "https://open.spotify.com/track/6DgMjSTiKodctEfV68Azlf"
+    },
+    {
+      "name": "Burn This Shit Down (from GTAVI: The Album)",
+      "artist": "Travis Scott",
+      "album": "Burn This Shit Down (from GTAVI: The Album)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
+      "external_url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb"
     },
     {
       "name": "Too Fast 4 You!",
@@ -107,6 +93,13 @@
       "external_url": "https://open.spotify.com/track/25xNxa7LkYxny76ilv1ap6"
     },
     {
+      "name": "RHYNO (from GTAVI: The Album)",
+      "artist": "Travis Scott",
+      "album": "RHYNO (from GTAVI: The Album)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731df7da7e2f1430731f1db26c",
+      "external_url": "https://open.spotify.com/track/2QrLrUqdSg5njDVEqq5QFp"
+    },
+    {
       "name": "No pyjamas",
       "artist": "Say Now",
       "album": "Say what you see",
@@ -114,18 +107,18 @@
       "external_url": "https://open.spotify.com/track/50PRuiydKQrJ0qnsafWX7P"
     },
     {
-      "name": "Party With The Boys",
-      "artist": "Don Toliver",
-      "album": "NITROUS",
-      "image": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
-      "external_url": "https://open.spotify.com/track/2NnVx5oq7NJTn1ofKYxfvW"
-    },
-    {
       "name": "CENTERSTAGE (feat. Roy Blair)",
       "artist": "Don Toliver",
       "album": "NITROUS",
       "image": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
       "external_url": "https://open.spotify.com/track/2i5lgqIvDL1zbt4csn7QLB"
+    },
+    {
+      "name": "Party With The Boys",
+      "artist": "Don Toliver",
+      "album": "NITROUS",
+      "image": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
+      "external_url": "https://open.spotify.com/track/2NnVx5oq7NJTn1ofKYxfvW"
     },
     {
       "name": "Take Off!",
@@ -140,6 +133,13 @@
       "album": "MELTING MOMENT",
       "image": "https://i.scdn.co/image/ab67616d0000b273f78bb04e337eb2cb5e249cb4",
       "external_url": "https://open.spotify.com/track/6TsPjwYTD7nDTvpIQdi6qc"
+    },
+    {
+      "name": "Away From Home",
+      "artist": "Drake",
+      "album": "For All The Dogs",
+      "image": "https://i.scdn.co/image/ab67616d0000b2737d384516b23347e92a587ed1",
+      "external_url": "https://open.spotify.com/track/4IcbUXrAzBtn6iUO1LP471"
     },
     {
       "name": "XY",
@@ -170,11 +170,11 @@
       "external_url": "https://open.spotify.com/track/2BnVjXTKGlDgBw6QMWuXOw"
     },
     {
-      "name": "Notice",
-      "artist": "Moe Shop",
-      "album": "Moe Moe",
-      "image": "https://i.scdn.co/image/ab67616d0000b2735fcd8144ff007592c8018cd7",
-      "external_url": "https://open.spotify.com/track/4n0sVfRnd0UJsqcbPj7GqN"
+      "name": "Beyond",
+      "artist": "Voyage",
+      "album": "Beyond",
+      "image": "https://i.scdn.co/image/ab67616d0000b273831125cfde4dc613777ccf9c",
+      "external_url": "https://open.spotify.com/track/4Kp0VqNnu2EXA8QDaO3gYZ"
     }
   ],
   "topArtists": [
@@ -209,18 +209,18 @@
       "external_url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
     },
     {
+      "name": "Say Now",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb44c56eaaf4f80263ec02248a",
+      "external_url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
+    },
+    {
       "name": "Playboi Carti",
       "genres": [
         "rage rap"
       ],
       "image": "https://i.scdn.co/image/ab6761610000e5ebba50ca67ffc3097f6ea1710a",
       "external_url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
-    },
-    {
-      "name": "Say Now",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb44c56eaaf4f80263ec02248a",
-      "external_url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
     },
     {
       "name": "Ken Carson",
