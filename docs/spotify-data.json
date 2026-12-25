@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T13:25:28.080Z",
+  "lastUpdated": "2026-12-25T13:14:14.218Z",
   "topTracks": [
     {
       "name": "Hot & talking",
@@ -51,13 +51,6 @@
       "external_url": "https://open.spotify.com/track/3tJwazgzs1oyFeBZboDczp"
     },
     {
-      "name": "eradicate",
-      "artist": "KULAPHANTASY",
-      "album": "eradicate",
-      "image": "https://i.scdn.co/image/ab67616d0000b273e3acf3c81280a86e081199bf",
-      "external_url": "https://open.spotify.com/track/0eudKExxZrQIO4Ay6TagpL"
-    },
-    {
       "name": "Cloud 9",
       "artist": "Tinashe",
       "album": "Popstar",
@@ -65,18 +58,18 @@
       "external_url": "https://open.spotify.com/track/5ukcdW4MPdIVbda5IXed1d"
     },
     {
+      "name": "eradicate",
+      "artist": "KULAPHANTASY",
+      "album": "eradicate",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e3acf3c81280a86e081199bf",
+      "external_url": "https://open.spotify.com/track/0eudKExxZrQIO4Ay6TagpL"
+    },
+    {
       "name": "Met my match",
       "artist": "Say Now",
       "album": "Met my match",
       "image": "https://i.scdn.co/image/ab67616d0000b27377974b92208cc63b1cdde2ae",
       "external_url": "https://open.spotify.com/track/6DgMjSTiKodctEfV68Azlf"
-    },
-    {
-      "name": "Burn This Shit Down (from GTAVI: The Album)",
-      "artist": "Travis Scott",
-      "album": "Burn This Shit Down (from GTAVI: The Album)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
-      "external_url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb"
     },
     {
       "name": "Too Fast 4 You!",
@@ -128,6 +121,13 @@
       "external_url": "https://open.spotify.com/track/2Orcnd1tccGAIUfbRojSlb"
     },
     {
+      "name": "Monster",
+      "artist": "Molly Santana",
+      "album": "Black Punk",
+      "image": "https://i.scdn.co/image/ab67616d0000b27388cd814fbed16ea0bdd28136",
+      "external_url": "https://open.spotify.com/track/2Xrio6EpMu0IkS9p3vWz5J"
+    },
+    {
       "name": "FACT 2",
       "artist": "POiSON GiRL FRiEND",
       "album": "MELTING MOMENT",
@@ -170,11 +170,11 @@
       "external_url": "https://open.spotify.com/track/2BnVjXTKGlDgBw6QMWuXOw"
     },
     {
-      "name": "Beyond",
-      "artist": "Voyage",
-      "album": "Beyond",
-      "image": "https://i.scdn.co/image/ab67616d0000b273831125cfde4dc613777ccf9c",
-      "external_url": "https://open.spotify.com/track/4Kp0VqNnu2EXA8QDaO3gYZ"
+      "name": "Burn This Shit Down (from GTAVI: The Album)",
+      "artist": "Travis Scott",
+      "album": "Burn This Shit Down (from GTAVI: The Album)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
+      "external_url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb"
     }
   ],
   "topArtists": [
@@ -223,6 +223,12 @@
       "external_url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
     },
     {
+      "name": "Molly Santana",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb31acee2cf3bf45dbb8bfee0f",
+      "external_url": "https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU"
+    },
+    {
       "name": "Ken Carson",
       "genres": [
         "rage rap"
@@ -241,20 +247,12 @@
       "external_url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O"
     },
     {
-      "name": "Travis Scott",
+      "name": "Future",
       "genres": [
         "rap"
       ],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb19c2790744c792d05570bb71",
-      "external_url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
-    },
-    {
-      "name": "kuru",
-      "genres": [
-        "hyperpop"
-      ],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb622b944c6c31fde51c5e2ab9",
-      "external_url": "https://open.spotify.com/artist/1KJ5ZZBncdHtz60i3fiQYu"
+      "image": "https://i.scdn.co/image/ab6761610000e5eb2c472c891062acb4f3068583",
+      "external_url": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
     }
   ]
 }
