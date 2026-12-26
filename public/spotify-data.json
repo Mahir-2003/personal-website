@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T13:14:14.218Z",
+  "lastUpdated": "2026-12-26T12:35:11.011Z",
   "topTracks": [
     {
       "name": "Hot & talking",
@@ -7,13 +7,6 @@
       "album": "Hot & talking",
       "image": "https://i.scdn.co/image/ab67616d0000b273374c61b2c7776a61535e2e98",
       "external_url": "https://open.spotify.com/track/2P9AVxACR93BZDs3l79cfl"
-    },
-    {
-      "name": "AHH YEA",
-      "artist": "Playboi Carti",
-      "album": "Grand Theft Auto VI: The Album",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
-      "external_url": "https://open.spotify.com/track/5tLZfwzwK8KxoBsNwbNFDI"
     },
     {
       "name": "Privileged Rappers",
@@ -28,6 +21,13 @@
       "album": "Popstar",
       "image": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf",
       "external_url": "https://open.spotify.com/track/09VMgxIhiWqEyI9JQQIr55"
+    },
+    {
+      "name": "AHH YEA",
+      "artist": "Playboi Carti",
+      "album": "Grand Theft Auto VI: The Album",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
+      "external_url": "https://open.spotify.com/track/5tLZfwzwK8KxoBsNwbNFDI"
     },
     {
       "name": "Pillow",
@@ -58,18 +58,11 @@
       "external_url": "https://open.spotify.com/track/5ukcdW4MPdIVbda5IXed1d"
     },
     {
-      "name": "eradicate",
-      "artist": "KULAPHANTASY",
-      "album": "eradicate",
-      "image": "https://i.scdn.co/image/ab67616d0000b273e3acf3c81280a86e081199bf",
-      "external_url": "https://open.spotify.com/track/0eudKExxZrQIO4Ay6TagpL"
-    },
-    {
-      "name": "Met my match",
-      "artist": "Say Now",
-      "album": "Met my match",
-      "image": "https://i.scdn.co/image/ab67616d0000b27377974b92208cc63b1cdde2ae",
-      "external_url": "https://open.spotify.com/track/6DgMjSTiKodctEfV68Azlf"
+      "name": "Top Off",
+      "artist": "Gunna",
+      "album": "Drip Season 3 (Deluxe)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732126cefdec121f059b911a7e",
+      "external_url": "https://open.spotify.com/track/0HCnj7pfrvshnocOJUFeit"
     },
     {
       "name": "Too Fast 4 You!",
@@ -86,18 +79,11 @@
       "external_url": "https://open.spotify.com/track/25xNxa7LkYxny76ilv1ap6"
     },
     {
-      "name": "RHYNO (from GTAVI: The Album)",
-      "artist": "Travis Scott",
-      "album": "RHYNO (from GTAVI: The Album)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2731df7da7e2f1430731f1db26c",
-      "external_url": "https://open.spotify.com/track/2QrLrUqdSg5njDVEqq5QFp"
-    },
-    {
-      "name": "No pyjamas",
+      "name": "Met my match",
       "artist": "Say Now",
-      "album": "Say what you see",
-      "image": "https://i.scdn.co/image/ab67616d0000b273b13ed9a531add25f5bd0ba34",
-      "external_url": "https://open.spotify.com/track/50PRuiydKQrJ0qnsafWX7P"
+      "album": "Met my match",
+      "image": "https://i.scdn.co/image/ab67616d0000b27377974b92208cc63b1cdde2ae",
+      "external_url": "https://open.spotify.com/track/6DgMjSTiKodctEfV68Azlf"
     },
     {
       "name": "CENTERSTAGE (feat. Roy Blair)",
@@ -121,11 +107,25 @@
       "external_url": "https://open.spotify.com/track/2Orcnd1tccGAIUfbRojSlb"
     },
     {
+      "name": "RHYNO (from GTAVI: The Album)",
+      "artist": "Travis Scott",
+      "album": "RHYNO (from GTAVI: The Album)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731df7da7e2f1430731f1db26c",
+      "external_url": "https://open.spotify.com/track/2QrLrUqdSg5njDVEqq5QFp"
+    },
+    {
       "name": "Monster",
       "artist": "Molly Santana",
       "album": "Black Punk",
       "image": "https://i.scdn.co/image/ab67616d0000b27388cd814fbed16ea0bdd28136",
       "external_url": "https://open.spotify.com/track/2Xrio6EpMu0IkS9p3vWz5J"
+    },
+    {
+      "name": "No pyjamas",
+      "artist": "Say Now",
+      "album": "Say what you see",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b13ed9a531add25f5bd0ba34",
+      "external_url": "https://open.spotify.com/track/50PRuiydKQrJ0qnsafWX7P"
     },
     {
       "name": "FACT 2",
@@ -209,18 +209,18 @@
       "external_url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
     },
     {
-      "name": "Say Now",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb44c56eaaf4f80263ec02248a",
-      "external_url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
-    },
-    {
       "name": "Playboi Carti",
       "genres": [
         "rage rap"
       ],
       "image": "https://i.scdn.co/image/ab6761610000e5ebba50ca67ffc3097f6ea1710a",
       "external_url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
+    },
+    {
+      "name": "Say Now",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb44c56eaaf4f80263ec02248a",
+      "external_url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
     },
     {
       "name": "Molly Santana",
@@ -247,12 +247,12 @@
       "external_url": "https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O"
     },
     {
-      "name": "Future",
+      "name": "Gunna",
       "genres": [
-        "rap"
+        "melodic rap"
       ],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb2c472c891062acb4f3068583",
-      "external_url": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+      "image": "https://i.scdn.co/image/ab6761610000e5ebb99bd0e431142f2919a58276",
+      "external_url": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ"
     }
   ]
 }
