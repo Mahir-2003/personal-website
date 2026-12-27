@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T12:35:11.011Z",
+  "lastUpdated": "2026-12-27T12:47:30.342Z",
   "topTracks": [
     {
       "name": "Hot & talking",
@@ -58,6 +58,20 @@
       "external_url": "https://open.spotify.com/track/5ukcdW4MPdIVbda5IXed1d"
     },
     {
+      "name": "Take Off!",
+      "artist": "A.L.I.S.O.N",
+      "album": "Stargazing/Take Off!",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738e766f506b6186136e85add4",
+      "external_url": "https://open.spotify.com/track/2Orcnd1tccGAIUfbRojSlb"
+    },
+    {
+      "name": "Monster",
+      "artist": "Molly Santana",
+      "album": "Black Punk",
+      "image": "https://i.scdn.co/image/ab67616d0000b27388cd814fbed16ea0bdd28136",
+      "external_url": "https://open.spotify.com/track/2Xrio6EpMu0IkS9p3vWz5J"
+    },
+    {
       "name": "Top Off",
       "artist": "Gunna",
       "album": "Drip Season 3 (Deluxe)",
@@ -100,25 +114,11 @@
       "external_url": "https://open.spotify.com/track/2NnVx5oq7NJTn1ofKYxfvW"
     },
     {
-      "name": "Take Off!",
-      "artist": "A.L.I.S.O.N",
-      "album": "Stargazing/Take Off!",
-      "image": "https://i.scdn.co/image/ab67616d0000b2738e766f506b6186136e85add4",
-      "external_url": "https://open.spotify.com/track/2Orcnd1tccGAIUfbRojSlb"
-    },
-    {
       "name": "RHYNO (from GTAVI: The Album)",
       "artist": "Travis Scott",
       "album": "RHYNO (from GTAVI: The Album)",
       "image": "https://i.scdn.co/image/ab67616d0000b2731df7da7e2f1430731f1db26c",
       "external_url": "https://open.spotify.com/track/2QrLrUqdSg5njDVEqq5QFp"
-    },
-    {
-      "name": "Monster",
-      "artist": "Molly Santana",
-      "album": "Black Punk",
-      "image": "https://i.scdn.co/image/ab67616d0000b27388cd814fbed16ea0bdd28136",
-      "external_url": "https://open.spotify.com/track/2Xrio6EpMu0IkS9p3vWz5J"
     },
     {
       "name": "No pyjamas",
@@ -140,6 +140,13 @@
       "album": "For All The Dogs",
       "image": "https://i.scdn.co/image/ab67616d0000b2737d384516b23347e92a587ed1",
       "external_url": "https://open.spotify.com/track/4IcbUXrAzBtn6iUO1LP471"
+    },
+    {
+      "name": "T I L T",
+      "artist": "De Lorra",
+      "album": "Stratford Ct. | Sonus Auri",
+      "image": "https://i.scdn.co/image/ab67616d0000b273bf8a382030276cd20fa2e87d",
+      "external_url": "https://open.spotify.com/track/00IaRdsPOvjHjOkWnZjCHC"
     },
     {
       "name": "XY",
@@ -168,13 +175,6 @@
       "album": "Image 1983 - 1998",
       "image": "https://i.scdn.co/image/ab67616d0000b273158f04e5af0516520ab0eb71",
       "external_url": "https://open.spotify.com/track/2BnVjXTKGlDgBw6QMWuXOw"
-    },
-    {
-      "name": "Burn This Shit Down (from GTAVI: The Album)",
-      "artist": "Travis Scott",
-      "album": "Burn This Shit Down (from GTAVI: The Album)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
-      "external_url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb"
     }
   ],
   "topArtists": [
@@ -217,16 +217,16 @@
       "external_url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
     },
     {
-      "name": "Say Now",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb44c56eaaf4f80263ec02248a",
-      "external_url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
-    },
-    {
       "name": "Molly Santana",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb31acee2cf3bf45dbb8bfee0f",
       "external_url": "https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU"
+    },
+    {
+      "name": "Say Now",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb44c56eaaf4f80263ec02248a",
+      "external_url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
     },
     {
       "name": "Ken Carson",
