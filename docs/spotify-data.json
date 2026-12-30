@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T14:40:38.103Z",
+  "lastUpdated": "2026-12-30T13:47:40.507Z",
   "topTracks": [
     {
       "name": "Hot & talking",
@@ -30,13 +30,6 @@
       "external_url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo"
     },
     {
-      "name": "Pillow",
-      "artist": "Say Now",
-      "album": "Say what you see",
-      "image": "https://i.scdn.co/image/ab67616d0000b273b13ed9a531add25f5bd0ba34",
-      "external_url": "https://open.spotify.com/track/35isuIu77UMkiliI8q8xvN"
-    },
-    {
       "name": "Top Off",
       "artist": "Gunna",
       "album": "Drip Season 3 (Deluxe)",
@@ -49,13 +42,6 @@
       "album": "Whole Lotta Red",
       "image": "https://i.scdn.co/image/ab67616d0000b27398ea0e689c91f8fea726d9bb",
       "external_url": "https://open.spotify.com/track/0cgD36xPIJBdKUNJRHYDgP"
-    },
-    {
-      "name": "Blowing Emotions",
-      "artist": "Nine Vicious",
-      "album": "EMOTIONS",
-      "image": "https://i.scdn.co/image/ab67616d0000b2739382b279fa552e0fae460a85",
-      "external_url": "https://open.spotify.com/track/3tJwazgzs1oyFeBZboDczp"
     },
     {
       "name": "Cloud 9",
@@ -79,6 +65,13 @@
       "external_url": "https://open.spotify.com/track/2Xrio6EpMu0IkS9p3vWz5J"
     },
     {
+      "name": "Pillow",
+      "artist": "Say Now",
+      "album": "Say what you see",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b13ed9a531add25f5bd0ba34",
+      "external_url": "https://open.spotify.com/track/35isuIu77UMkiliI8q8xvN"
+    },
+    {
       "name": "Too Fast 4 You!",
       "artist": "OsamaSon",
       "album": "Too Fast 4 You!",
@@ -100,6 +93,13 @@
       "external_url": "https://open.spotify.com/track/25xNxa7LkYxny76ilv1ap6"
     },
     {
+      "name": "Blowing Emotions",
+      "artist": "Nine Vicious",
+      "album": "EMOTIONS",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739382b279fa552e0fae460a85",
+      "external_url": "https://open.spotify.com/track/3tJwazgzs1oyFeBZboDczp"
+    },
+    {
       "name": "CENTERSTAGE (feat. Roy Blair)",
       "artist": "Don Toliver",
       "album": "NITROUS",
@@ -112,13 +112,6 @@
       "album": "NITROUS",
       "image": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
       "external_url": "https://open.spotify.com/track/2NnVx5oq7NJTn1ofKYxfvW"
-    },
-    {
-      "name": "AHH YEA",
-      "artist": "Playboi Carti",
-      "album": "Grand Theft Auto VI: The Album",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
-      "external_url": "https://open.spotify.com/track/5tLZfwzwK8KxoBsNwbNFDI"
     },
     {
       "name": "Long Time - Intro",
@@ -140,13 +133,6 @@
       "album": "Whole Lotta Red",
       "image": "https://i.scdn.co/image/ab67616d0000b27398ea0e689c91f8fea726d9bb",
       "external_url": "https://open.spotify.com/track/7zLMYtNJcabv4h4wBnjNQI"
-    },
-    {
-      "name": "Met my match",
-      "artist": "Say Now",
-      "album": "Met my match",
-      "image": "https://i.scdn.co/image/ab67616d0000b27377974b92208cc63b1cdde2ae",
-      "external_url": "https://open.spotify.com/track/6DgMjSTiKodctEfV68Azlf"
     },
     {
       "name": "Away From Home",
@@ -175,6 +161,20 @@
       "album": "NITROUS",
       "image": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
       "external_url": "https://open.spotify.com/track/1QsqM8jQcsPzR7exOTKFkw"
+    },
+    {
+      "name": "Amanogawa",
+      "artist": "Susumu Yokota",
+      "album": "Image 1983 - 1998",
+      "image": "https://i.scdn.co/image/ab67616d0000b273158f04e5af0516520ab0eb71",
+      "external_url": "https://open.spotify.com/track/2BnVjXTKGlDgBw6QMWuXOw"
+    },
+    {
+      "name": "Høliday",
+      "artist": "Molly Santana",
+      "album": "Black Punk",
+      "image": "https://i.scdn.co/image/ab67616d0000b27388cd814fbed16ea0bdd28136",
+      "external_url": "https://open.spotify.com/track/3UO4wZcDFhl5d2f2Qy4QHl"
     }
   ],
   "topArtists": [
@@ -231,18 +231,18 @@
       "external_url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX"
     },
     {
-      "name": "Say Now",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb44c56eaaf4f80263ec02248a",
-      "external_url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
-    },
-    {
       "name": "Gunna",
       "genres": [
         "melodic rap"
       ],
       "image": "https://i.scdn.co/image/ab6761610000e5ebb99bd0e431142f2919a58276",
       "external_url": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ"
+    },
+    {
+      "name": "Say Now",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb44c56eaaf4f80263ec02248a",
+      "external_url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
     },
     {
       "name": "Travis Scott",
