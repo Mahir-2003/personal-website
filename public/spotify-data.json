@@ -1,6 +1,13 @@
 {
-  "lastUpdated": "2026-12-31T13:59:46.156Z",
+  "lastUpdated": "2027-01-01T14:38:52.859Z",
   "topTracks": [
+    {
+      "name": "slide",
+      "artist": "Doja Cat",
+      "album": "GIRLJUNK MIXTAPE",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
+      "external_url": "https://open.spotify.com/track/2mjFdg1yfRQ35QvGmE4jVB"
+    },
     {
       "name": "Hot & talking",
       "artist": "Say Now",
@@ -16,11 +23,32 @@
       "external_url": "https://open.spotify.com/track/7l2nxyx7IkBX5orhkALg0V"
     },
     {
+      "name": "turn the lights ooon",
+      "artist": "Doja Cat",
+      "album": "GIRLJUNK MIXTAPE",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
+      "external_url": "https://open.spotify.com/track/18ipbGXUEKhvlPdhgy1kP7"
+    },
+    {
       "name": "Melatonin",
       "artist": "Tinashe",
       "album": "Popstar",
       "image": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf",
       "external_url": "https://open.spotify.com/track/09VMgxIhiWqEyI9JQQIr55"
+    },
+    {
+      "name": "kink (anything)",
+      "artist": "Doja Cat",
+      "album": "GIRLJUNK MIXTAPE",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
+      "external_url": "https://open.spotify.com/track/5l0PaCRC4gvxsCerREnfzU"
+    },
+    {
+      "name": "09",
+      "artist": "Doja Cat",
+      "album": "GIRLJUNK MIXTAPE",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
+      "external_url": "https://open.spotify.com/track/1Ipsj6scOMfJS5WWTRIvU3"
     },
     {
       "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
@@ -44,25 +72,18 @@
       "external_url": "https://open.spotify.com/track/0cgD36xPIJBdKUNJRHYDgP"
     },
     {
+      "name": "Power",
+      "artist": "Molly Santana",
+      "album": "Black Punk",
+      "image": "https://i.scdn.co/image/ab67616d0000b27388cd814fbed16ea0bdd28136",
+      "external_url": "https://open.spotify.com/track/7FhAKMSYNyOwo4kr0G9I3c"
+    },
+    {
       "name": "Take Off!",
       "artist": "A.L.I.S.O.N",
       "album": "Stargazing/Take Off!",
       "image": "https://i.scdn.co/image/ab67616d0000b2738e766f506b6186136e85add4",
       "external_url": "https://open.spotify.com/track/2Orcnd1tccGAIUfbRojSlb"
-    },
-    {
-      "name": "turn the lights ooon",
-      "artist": "Doja Cat",
-      "album": "GIRLJUNK MIXTAPE",
-      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
-      "external_url": "https://open.spotify.com/track/18ipbGXUEKhvlPdhgy1kP7"
-    },
-    {
-      "name": "09",
-      "artist": "Doja Cat",
-      "album": "GIRLJUNK MIXTAPE",
-      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
-      "external_url": "https://open.spotify.com/track/1Ipsj6scOMfJS5WWTRIvU3"
     },
     {
       "name": "Monster",
@@ -72,13 +93,6 @@
       "external_url": "https://open.spotify.com/track/2Xrio6EpMu0IkS9p3vWz5J"
     },
     {
-      "name": "slide",
-      "artist": "Doja Cat",
-      "album": "GIRLJUNK MIXTAPE",
-      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
-      "external_url": "https://open.spotify.com/track/2mjFdg1yfRQ35QvGmE4jVB"
-    },
-    {
       "name": "Too Fast 4 You!",
       "artist": "OsamaSon",
       "album": "Too Fast 4 You!",
@@ -86,18 +100,32 @@
       "external_url": "https://open.spotify.com/track/42RI8FkS5TUUh2WgCnlZ4C"
     },
     {
-      "name": "Power",
-      "artist": "Molly Santana",
-      "album": "Black Punk",
-      "image": "https://i.scdn.co/image/ab67616d0000b27388cd814fbed16ea0bdd28136",
-      "external_url": "https://open.spotify.com/track/7FhAKMSYNyOwo4kr0G9I3c"
+      "name": "did i lie",
+      "artist": "Doja Cat",
+      "album": "GIRLJUNK MIXTAPE",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
+      "external_url": "https://open.spotify.com/track/6Dn1A7DTenieZOc5uNNxU9"
     },
     {
-      "name": "Cloud 9",
-      "artist": "Tinashe",
-      "album": "Popstar",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf",
-      "external_url": "https://open.spotify.com/track/5ukcdW4MPdIVbda5IXed1d"
+      "name": "thru my head",
+      "artist": "Doja Cat",
+      "album": "GIRLJUNK MIXTAPE",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
+      "external_url": "https://open.spotify.com/track/6MBIbzzNxdjKfJjx5qv64L"
+    },
+    {
+      "name": "chrome hearts (feat. Sully10x)",
+      "artist": "Doja Cat",
+      "album": "GIRLJUNK MIXTAPE",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
+      "external_url": "https://open.spotify.com/track/0oCdYiQzR9zFym7mYp7hF4"
+    },
+    {
+      "name": "i don't mind",
+      "artist": "Doja Cat",
+      "album": "GIRLJUNK MIXTAPE",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
+      "external_url": "https://open.spotify.com/track/19xmgQfGz0dVSlFlGnkfzA"
     },
     {
       "name": "Place",
@@ -114,11 +142,25 @@
       "external_url": "https://open.spotify.com/track/25xNxa7LkYxny76ilv1ap6"
     },
     {
+      "name": "Høliday",
+      "artist": "Molly Santana",
+      "album": "Black Punk",
+      "image": "https://i.scdn.co/image/ab67616d0000b27388cd814fbed16ea0bdd28136",
+      "external_url": "https://open.spotify.com/track/3UO4wZcDFhl5d2f2Qy4QHl"
+    },
+    {
       "name": "Blowing Emotions",
       "artist": "Nine Vicious",
       "album": "EMOTIONS",
       "image": "https://i.scdn.co/image/ab67616d0000b2739382b279fa552e0fae460a85",
       "external_url": "https://open.spotify.com/track/3tJwazgzs1oyFeBZboDczp"
+    },
+    {
+      "name": "delusional",
+      "artist": "Ken Carson",
+      "album": "delusional",
+      "image": "https://i.scdn.co/image/ab67616d0000b273046eeb267309a2237cff41c7",
+      "external_url": "https://open.spotify.com/track/5116BQqgzOZ24Dx0ZKkagU"
     },
     {
       "name": "CENTERSTAGE (feat. Roy Blair)",
@@ -128,53 +170,11 @@
       "external_url": "https://open.spotify.com/track/2i5lgqIvDL1zbt4csn7QLB"
     },
     {
-      "name": "Party With The Boys",
-      "artist": "Don Toliver",
-      "album": "NITROUS",
-      "image": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
-      "external_url": "https://open.spotify.com/track/2NnVx5oq7NJTn1ofKYxfvW"
-    },
-    {
       "name": "toot it",
       "artist": "Doja Cat",
       "album": "GIRLJUNK MIXTAPE",
       "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
       "external_url": "https://open.spotify.com/track/1Wr34Lo4x4vHDCqCZ61pNY"
-    },
-    {
-      "name": "Long Time - Intro",
-      "artist": "Playboi Carti",
-      "album": "Die Lit",
-      "image": "https://i.scdn.co/image/ab67616d0000b273a1e867d40e7bb29ced5c0194",
-      "external_url": "https://open.spotify.com/track/4IO2X2YoXoUMv0M2rwomLC"
-    },
-    {
-      "name": "Ain't Like You",
-      "artist": "Molly Santana",
-      "album": "Black Punk",
-      "image": "https://i.scdn.co/image/ab67616d0000b27388cd814fbed16ea0bdd28136",
-      "external_url": "https://open.spotify.com/track/5FoXYwuzrRzRb21KVBeK8A"
-    },
-    {
-      "name": "FACT 2",
-      "artist": "POiSON GiRL FRiEND",
-      "album": "MELTING MOMENT",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f78bb04e337eb2cb5e249cb4",
-      "external_url": "https://open.spotify.com/track/6TsPjwYTD7nDTvpIQdi6qc"
-    },
-    {
-      "name": "M3tamorphosis (feat. Kid Cudi)",
-      "artist": "Playboi Carti",
-      "album": "Whole Lotta Red",
-      "image": "https://i.scdn.co/image/ab67616d0000b27398ea0e689c91f8fea726d9bb",
-      "external_url": "https://open.spotify.com/track/7zLMYtNJcabv4h4wBnjNQI"
-    },
-    {
-      "name": "Pillow",
-      "artist": "Say Now",
-      "album": "Say what you see",
-      "image": "https://i.scdn.co/image/ab67616d0000b273b13ed9a531add25f5bd0ba34",
-      "external_url": "https://open.spotify.com/track/35isuIu77UMkiliI8q8xvN"
     }
   ],
   "topArtists": [
@@ -215,18 +215,18 @@
       "external_url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
     },
     {
+      "name": "Molly Santana",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb31acee2cf3bf45dbb8bfee0f",
+      "external_url": "https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU"
+    },
+    {
       "name": "Destroy Lonely",
       "genres": [
         "rage rap"
       ],
       "image": "https://i.scdn.co/image/ab6761610000e5ebd4687f69ce1804bdbbc05517",
       "external_url": "https://open.spotify.com/artist/1HPW4jeRjXBFRoUnSvBzoD"
-    },
-    {
-      "name": "Molly Santana",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb31acee2cf3bf45dbb8bfee0f",
-      "external_url": "https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU"
     },
     {
       "name": "Ken Carson",
