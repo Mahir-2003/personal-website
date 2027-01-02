@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T14:38:52.859Z",
+  "lastUpdated": "2027-01-02T13:11:30.285Z",
   "topTracks": [
     {
       "name": "slide",
@@ -30,11 +30,11 @@
       "external_url": "https://open.spotify.com/track/18ipbGXUEKhvlPdhgy1kP7"
     },
     {
-      "name": "Melatonin",
-      "artist": "Tinashe",
-      "album": "Popstar",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf",
-      "external_url": "https://open.spotify.com/track/09VMgxIhiWqEyI9JQQIr55"
+      "name": "09",
+      "artist": "Doja Cat",
+      "album": "GIRLJUNK MIXTAPE",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
+      "external_url": "https://open.spotify.com/track/1Ipsj6scOMfJS5WWTRIvU3"
     },
     {
       "name": "kink (anything)",
@@ -44,18 +44,11 @@
       "external_url": "https://open.spotify.com/track/5l0PaCRC4gvxsCerREnfzU"
     },
     {
-      "name": "09",
-      "artist": "Doja Cat",
-      "album": "GIRLJUNK MIXTAPE",
-      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
-      "external_url": "https://open.spotify.com/track/1Ipsj6scOMfJS5WWTRIvU3"
-    },
-    {
-      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
-      "artist": "Don Toliver",
-      "album": "NITROUS",
-      "image": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
-      "external_url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo"
+      "name": "Melatonin",
+      "artist": "Tinashe",
+      "album": "Popstar",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf",
+      "external_url": "https://open.spotify.com/track/09VMgxIhiWqEyI9JQQIr55"
     },
     {
       "name": "Top Off",
@@ -79,6 +72,13 @@
       "external_url": "https://open.spotify.com/track/7FhAKMSYNyOwo4kr0G9I3c"
     },
     {
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "artist": "Don Toliver",
+      "album": "NITROUS",
+      "image": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
+      "external_url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo"
+    },
+    {
       "name": "Take Off!",
       "artist": "A.L.I.S.O.N",
       "album": "Stargazing/Take Off!",
@@ -93,32 +93,11 @@
       "external_url": "https://open.spotify.com/track/2Xrio6EpMu0IkS9p3vWz5J"
     },
     {
-      "name": "Too Fast 4 You!",
-      "artist": "OsamaSon",
-      "album": "Too Fast 4 You!",
-      "image": "https://i.scdn.co/image/ab67616d0000b273586ca23561aae2b985e60499",
-      "external_url": "https://open.spotify.com/track/42RI8FkS5TUUh2WgCnlZ4C"
-    },
-    {
       "name": "did i lie",
       "artist": "Doja Cat",
       "album": "GIRLJUNK MIXTAPE",
       "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
       "external_url": "https://open.spotify.com/track/6Dn1A7DTenieZOc5uNNxU9"
-    },
-    {
-      "name": "thru my head",
-      "artist": "Doja Cat",
-      "album": "GIRLJUNK MIXTAPE",
-      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
-      "external_url": "https://open.spotify.com/track/6MBIbzzNxdjKfJjx5qv64L"
-    },
-    {
-      "name": "chrome hearts (feat. Sully10x)",
-      "artist": "Doja Cat",
-      "album": "GIRLJUNK MIXTAPE",
-      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
-      "external_url": "https://open.spotify.com/track/0oCdYiQzR9zFym7mYp7hF4"
     },
     {
       "name": "i don't mind",
@@ -128,6 +107,34 @@
       "external_url": "https://open.spotify.com/track/19xmgQfGz0dVSlFlGnkfzA"
     },
     {
+      "name": "chrome hearts (feat. Sully10x)",
+      "artist": "Doja Cat",
+      "album": "GIRLJUNK MIXTAPE",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
+      "external_url": "https://open.spotify.com/track/0oCdYiQzR9zFym7mYp7hF4"
+    },
+    {
+      "name": "toot it",
+      "artist": "Doja Cat",
+      "album": "GIRLJUNK MIXTAPE",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
+      "external_url": "https://open.spotify.com/track/1Wr34Lo4x4vHDCqCZ61pNY"
+    },
+    {
+      "name": "Too Fast 4 You!",
+      "artist": "OsamaSon",
+      "album": "Too Fast 4 You!",
+      "image": "https://i.scdn.co/image/ab67616d0000b273586ca23561aae2b985e60499",
+      "external_url": "https://open.spotify.com/track/42RI8FkS5TUUh2WgCnlZ4C"
+    },
+    {
+      "name": "thru my head",
+      "artist": "Doja Cat",
+      "album": "GIRLJUNK MIXTAPE",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
+      "external_url": "https://open.spotify.com/track/6MBIbzzNxdjKfJjx5qv64L"
+    },
+    {
       "name": "Place",
       "artist": "Playboi Carti",
       "album": "Whole Lotta Red",
@@ -135,11 +142,11 @@
       "external_url": "https://open.spotify.com/track/1Bg2CNZw6S4e9cGWPmi0uI"
     },
     {
-      "name": "Crème Brûlée (feat. YoungBoy Never Broke Again)",
-      "artist": "Don Toliver",
-      "album": "NITROUS",
-      "image": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
-      "external_url": "https://open.spotify.com/track/25xNxa7LkYxny76ilv1ap6"
+      "name": "sweet n salty",
+      "artist": "Doja Cat",
+      "album": "GIRLJUNK MIXTAPE",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
+      "external_url": "https://open.spotify.com/track/2lKnWPPX8kRWKohOoJsTuY"
     },
     {
       "name": "Høliday",
@@ -163,18 +170,11 @@
       "external_url": "https://open.spotify.com/track/5116BQqgzOZ24Dx0ZKkagU"
     },
     {
-      "name": "CENTERSTAGE (feat. Roy Blair)",
-      "artist": "Don Toliver",
-      "album": "NITROUS",
-      "image": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
-      "external_url": "https://open.spotify.com/track/2i5lgqIvDL1zbt4csn7QLB"
-    },
-    {
-      "name": "toot it",
+      "name": "uni",
       "artist": "Doja Cat",
       "album": "GIRLJUNK MIXTAPE",
       "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
-      "external_url": "https://open.spotify.com/track/1Wr34Lo4x4vHDCqCZ61pNY"
+      "external_url": "https://open.spotify.com/track/5AZAJ5HLKqSIJi1q8CdNP5"
     }
   ],
   "topArtists": [
@@ -183,12 +183,6 @@
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb02614b953f403f2f1b23fdf9",
       "external_url": "https://open.spotify.com/artist/5cj0lLjcoR7YOSnhnX0Po5"
-    },
-    {
-      "name": "Don Toliver",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb95ef459a84c75fbdc20a070c",
-      "external_url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
     },
     {
       "name": "Playboi Carti",
@@ -221,6 +215,12 @@
       "external_url": "https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU"
     },
     {
+      "name": "Don Toliver",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb95ef459a84c75fbdc20a070c",
+      "external_url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+    },
+    {
       "name": "Destroy Lonely",
       "genres": [
         "rage rap"
@@ -229,20 +229,20 @@
       "external_url": "https://open.spotify.com/artist/1HPW4jeRjXBFRoUnSvBzoD"
     },
     {
-      "name": "Ken Carson",
-      "genres": [
-        "rage rap"
-      ],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb35033cc5f61a8529cb15f1de",
-      "external_url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX"
-    },
-    {
       "name": "Gunna",
       "genres": [
         "melodic rap"
       ],
       "image": "https://i.scdn.co/image/ab6761610000e5ebb99bd0e431142f2919a58276",
       "external_url": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ"
+    },
+    {
+      "name": "Ken Carson",
+      "genres": [
+        "rage rap"
+      ],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb35033cc5f61a8529cb15f1de",
+      "external_url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX"
     },
     {
       "name": "Travis Scott",
